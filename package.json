@@ -30,8 +30,9 @@
     "edge"
   ],
   "license": "MIT",
-  "author": "ckgiri",
-  "homepage": "https://github.com/ckgiri/inboxok#readme",
+  "author": "CK Giri <ckgdev@gmail.com>",
+  "funding": "https://github.com/ckgiri/inboxok?sponsor=1",
+  "homepage": "https://github.com/ckgiri/inboxok",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ckgiri/inboxok.git"
