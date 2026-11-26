@@ -1,6 +1,6 @@
 {
   "name": "inboxok",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Email validation for forms: syntax, disposable domains, typo suggestions ('Did you mean ana@gmail.com?'), role and free-provider detection. Synchronous, no DNS, runs in browsers, edge and Node. Zero dependencies.",
   "keywords": [
     "email",
